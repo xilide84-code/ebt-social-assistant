@@ -1,0 +1,10 @@
+# NCIS idea queue (researched Oct 16, 2026)
+Already done (skip): McGee calls Tony Probie (Oct 13), Gibbs/Tony reunion (Oct 14), Harmon 418 episodes (Oct 9).
+
+1. [IN PROGRESS] Young Ducky returns in Origins "Return of the Mack" (Oct 20): how Gibbs & Ducky became a team. North quote: "that's how Mark Harmon's Gibbs and David McCallum's Ducky became who they were". TIMELY + McCallum nostalgia. https://www.tvinsider.com/gallery/ncis-origins-adam-campbell-season-3-return-ducky-gibbs-reunion/ ; https://www.paramountpressexpress.com/cbs-studios/shows/ncis-origins/releases/
+2. Torres' dark past: "Sleeping Dogs" Oct 20, Mike O'Malley as handler Walt Keller. TIMELY (Wilmer). https://www.paramountpressexpress.com/cbs-studios/shows/ncis/releases/
+3. NCIS Tuesday ratings boom: S24 premiere 6.45M (most-watched since S21 finale 5/6/24, +21%); night avg 5.49M, +39%; Origins 4.39M (+20%); NCIS: New York 5.62M. https://www.paramountpressexpress.com/cbs-studios/shows/ncis/releases/?view=113351-cbs-all-ncis-tuesday-premieres-39-higher-than-last-year
+4. [IN PROGRESS] Where is Ziva? Tali in boarding school, Ziva lives nearby, "her presence will definitely be felt" (Binder); no plan for Cote de Pablo to appear. VIRAL/fan-emotion. https://www.cheatsheet.com/news/why-ziva-wont-be-joining-tony-in-ncis-season-24.html/ ; https://deadline.com/2026/07/michael-weatherly-ncis-return-season-24-1236972378/
+5. [DONE Nov 11 LIVE EBT] Why CBS picked NCIS: New York over Tony & Ziva S2: Reisenbach "We really wanted to bring the Sam Hanna character back." (Apr 15). Evergreen explainer. https://deadline.com/2026/04/cbs-ncis-new-york-ll-cool-j-tony-and-ziva-cancellation-1236862229/
+6. "Like and Subscribe" Oct 27: Tony faces "a threat far more intimidating than any killer" (teaser, fun guess piece). https://www.paramountpressexpress.com/cbs-studios/shows/ncis/releases/
+7. NCIS: Sydney S4: 10 episodes, midseason 2026-27, filming began late April in Sydney. https://www.paramountplus.com/sneak-peak/ncis-sydney-season-4-everything-you-need-to-know/ ; https://deadline.com/2026/01/ncis-ncis-origins-ncis-sydney-renewed-cbs-1236693385/

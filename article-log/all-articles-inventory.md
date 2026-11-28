@@ -1,0 +1,92 @@
+# All Articles Inventory (built Nov 4, 2026)
+
+Built from every /workspace folder that holds article files plus the master log (article-log.md, unchanged). Dates are the log date where available, otherwise the folder's file date. "not recorded" means it isn't saved anywhere. EBT = earlybirdtimes.com.
+
+## Every article
+
+| Date | Site | Title (H1) | Slug | Live URL | Folder |
+|---|---|---|---|---|---|
+| Nov 15, 2026 | EBT | Who Plays Dex Cashman on Heartland? Meet Dylan Hawco | who-plays-dex-heartland | https://www.earlybirdtimes.com/who-plays-dex-heartland/ | not recorded |
+| Nov 3, 2026 | EBT | Every Man Who Ever Loved Amy Fleming on Heartland | amy-fleming-love-interests-heartland | https://www.earlybirdtimes.com/amy-fleming-love-interests-heartland/ | amy-fleming-love-interests |
+| Nov 2, 2026 | EBT | Amber Marshall on Real-Life Loss and Giving Amy Another Chance at Love | amber-marshall-heartland-amy-love-loss | https://www.earlybirdtimes.com/amber-marshall-heartland-amy-love-loss/ | amber-marshall-love-loss-update |
+| Nov 2, 2026 | EBT | The Familiar Faces Behind NCIS | ncis-cast-before-they-were-famous | https://www.earlybirdtimes.com/ncis-cast-before-they-were-famous/ | ncis-cast-before-famous-fix |
+| Nov 2, 2026 | EBT | The Abby Effect: How Pauley Perrette's NCIS Role Sent Real Fans Into Science | the-abby-effect-pauley-perrette-ncis | https://www.earlybirdtimes.com/the-abby-effect-pauley-perrette-ncis/ | pauley-perrette-abby-legacy-post |
+| Nov 1, 2026 | okdaily.info | "I Haven't Read a Word Yet": Kelly Reilly's Life Inside Beth Dutton | kelly-reilly-surprised-beth-dutton-storylines | https://www.okdaily.info/kelly-reilly-surprised-beth-dutton-storylines/ | kelly-reilly-beth-surprises-post |
+| Oct 31, 2026 (folder) | EBT | Amber Marshall Wouldn't Trade Her Life for Amy Fleming's (top pick) | amber-marshall-amy-difference | https://www.earlybirdtimes.com/amber-marshall-amy-difference/ (existing post; rewrite pasted in? not recorded) | amber-marshall-vs-amy-post |
+| Oct 31, 2026 | EBT | Heartland Cast Then and Now: The Kids Grew Up, and So Did We | heartland-cast-then-and-now | https://www.earlybirdtimes.com/heartland-cast-then-and-now/ | heartland-cast-then-and-now-post |
+| Oct 30, 2026 | okdaily.info | "I Wish We Had a Long Life Together": The Beautiful Legacy David McCallum Left Behind | david-mccallum-final-days-ncis-ducky-legacy | https://www.okdaily.info/david-mccallum-final-days-ncis-ducky-legacy/ | david-mccallum-final-days-post |
+| Oct 30, 2026 | okdaily.net | Alisha Newton Returns as Georgie in Heartland Season 20 | heartland-georgie-is-back | https://www.okdaily.net/heartland-georgie-is-back/ | heartland-georgie-season-19-return-post |
+| Oct 29, 2026 (folder) | EBT | How a Quiet Canadian Ranch Show Outlasted Almost Everything on TV | why-heartland-is-so-popular-love-family-ranching (planned) | not recorded (only a planned URL) | heartland-core-values-post |
+| Oct 29, 2026 (folder) | okdaily.net | Heartland's Michelle Morgan: Still Lou, Now Directing Too (top pick) | meet-lou-fleming-michelle-morgan-cbc-heartland (kept) | https://www.okdaily.net/meet-lou-fleming-michelle-morgan-cbc-heartland/ (existing post; rewrite status not recorded) | heartland-michelle-morgan-lou-post |
+| Oct 20, 2026 (folder) | okdaily.info | The Early NCIS Scene That Told Fans Exactly Who Gibbs Was | gibbs-treehouse-ncis-season-1-emotional-moment (kept) | https://www.okdaily.info/gibbs-treehouse-ncis-season-1-emotional-moment/ (existing post; rewrite status not recorded) | ncis-gibbs-treehouse-hung-out-to-dry-post |
+| Oct 20, 2026 | okdaily.net | NCIS: 10 Hidden Details You Missed About the Show | ncis-hidden-secrets | https://www.okdaily.net/ncis-hidden-secrets/ | ncis-hidden-details-post |
+| Oct 19, 2026 | EBT | How Mark Harmon Became an "Accidental Father" to Wilmer Valderrama on NCIS | ncis-mark-harmon-wilmer-valderrama-father-figure | https://www.earlybirdtimes.com/ncis-mark-harmon-wilmer-valderrama-father-figure/ | ncis-mark-harmon-wilmer-valderrama-post |
+| Oct 19, 2026 | EBT | Tony Came Home to NCIS. Ziva Is Still a Couple of Hours Away | where-is-ziva-ncis | https://www.earlybirdtimes.com/where-is-ziva-ncis/ | ncis-where-is-ziva-post |
+| Oct 19, 2026 | EBT | Hetty Spent Years Protecting Her Team, but She Never Got a Real Goodbye | what-happened-to-hetty-ncis | https://www.earlybirdtimes.com/what-happened-to-hetty-ncis/ | ncis-la-hetty-never-got-her-goodbye-post |
+| Oct 19, 2026 | EBT | Heartland at 20: The Loss That Changed the Show Forever / Heartland Lost Ty, Then Kept Going the Way Real Families Do | heartland-life-on-the-ranch-after-ty | https://www.earlybirdtimes.com/heartland-life-on-the-ranch-after-ty/ | heartland-life-on-the-ranch-after-ty-post |
+| Oct 4, 2026 | EBT | The Ty and Amy Fan Edit That Hits Harder Now Than the Day It Was Made | heartland-ty-amy-our-own-house | https://www.earlybirdtimes.com/heartland-ty-amy-our-own-house/ | not found (no heartland-ty-amy-our-own-house-fan-edit-post article files) |
+| Oct 18, 2026 | EBT | Shaun Johnston Told the Heartland Kids Not to Get Their Hopes Up | shaun-johnston-heartland-pilot-didnt-have-a-hope | https://www.earlybirdtimes.com/shaun-johnston-heartland-pilot-didnt-have-a-hope/ | heartland-shaun-johnston-pilot-didnt-have-a-hope-post |
+| Oct 18, 2026 | EBT | Heartland Gives Amy a Rival Who Shares Her Gift With Horses | heartland-winn-becker-amy-rival-brynn-godenir | https://www.earlybirdtimes.com/heartland-winn-becker-amy-rival-brynn-godenir/ | heartland-winn-becker-amy-rival-post |
+| Oct 17, 2026 | EBT | Jimmy Never Forgot the Man Who Paid His Hospital Bill | jimmy-marshals-season-2-debt-to-john-dutton | https://www.earlybirdtimes.com/jimmy-marshals-season-2-debt-to-john-dutton/ | marshals-jimmy-returns-debt-to-john-dutton-post |
+| Oct 17, 2026 | EBT | Shaun Johnston Was a Farm Kid Long Before He Was Grandpa Jack (folder H1 is older "Keeps the Heartland Kids' Photos in His Trailer") | how-shaun-johnston-became-heartland-jack-bartlett | https://www.earlybirdtimes.com/how-shaun-johnston-became-heartland-jack-bartlett/ | shaun-johnston-grandpa-jack-post |
+| Oct 17, 2026 | EBT | Heartland Puts Amy to Work on Tammy's Standardbred Racehorse | heartland-in-the-drivers-seat-tammy-standardbred-racehorse | https://www.earlybirdtimes.com/heartland-in-the-drivers-seat-tammy-standardbred-racehorse/ | heartland-s20e3-in-the-drivers-seat-post |
+| Oct 16, 2026 | EBT | Before Gibbs and Ducky Were Legends, There Was a Beach in 1992 | young-ducky-returns-ncis-origins-gibbs-friendship | https://www.earlybirdtimes.com/young-ducky-returns-ncis-origins-gibbs-friendship/ | ncis-origins-young-ducky-return-post |
+| Oct 16, 2026 | EBT | Heartland Feels Like Tea on the Couch With a Best Friend | heartland-comfort-tv-amber-marshall-breath-of-fresh-air | https://www.earlybirdtimes.com/heartland-comfort-tv-amber-marshall-breath-of-fresh-air/ | amber-heartland-breath-of-fresh-air-post |
+| Oct 15, 2026 | EBT | Heartland Season 20 Hits UP Faith & Family on November 19 | heartland-season-20-us-premiere-november-19 | https://www.earlybirdtimes.com/heartland-season-20-us-premiere-november-19/ | heartland-season-20-us-premiere-post |
+| Oct 15, 2026 | okdaily.net | Inside Amber Marshall's Long Day on the Heartland Set | amber-marshall-day-in-the-life-heartland-set | https://www.okdaily.net/amber-marshall-day-in-the-life-heartland-set/ | amber-day-in-the-life-post |
+| Oct 14, 2026 | EBT | Ten Years After "Copy That, Boss," Gibbs Walks Back Into NCIS to Find Tony in the Director's Chair | gibbs-and-tony-reunite-ten-years-after-copy-that-boss | https://www.earlybirdtimes.com/gibbs-and-tony-reunite-ten-years-after-copy-that-boss/ | ncis-origins-gibbs-tony-reunion-post |
+| Oct 13, 2026 | EBT | Amber Marshall's Real Life Is Surprisingly Close to Amy Fleming's, Right Down to the 4:30 a.m. Alarm | amber-marshalls-real-life-is-surprisingly-close-to-amy-flemings | https://www.earlybirdtimes.com/amber-marshalls-real-life-is-surprisingly-close-to-amy-flemings/ | amber-real-life-close-to-amy-post |
+| Oct 13, 2026 | EBT | McGee Finally Calls Tony "Probie," and It Happens on His First Day as NCIS Director | mcgee-calls-tony-probie-on-his-first-day-as-ncis-director | https://www.earlybirdtimes.com/mcgee-calls-tony-probie-on-his-first-day-as-ncis-director/ | ncis-mcgee-tony-probie-post |
+| Oct 13, 2026 | EBT | Hollywood Wrote Off Sally Field After The Flying Nun. Jack Nicholson Saw Something Else | sally-field-from-flying-nun-typecast-to-two-oscars | https://www.earlybirdtimes.com/sally-field-from-flying-nun-typecast-to-two-oscars/ | sally-field-post |
+| Oct 13, 2026 | okdaily.net | 14 Seasons, One Table: How Family Dinners Became the Heart of Blue Bloods | why-we-still-love-family-dinners-on-blue-bloods | https://www.okdaily.net/why-we-still-love-family-dinners-on-blue-bloods/ | blue-bloods-family-dinners-post |
+| Oct 12, 2026 | EBT | Amber Marshall: The Bullied Ontario Teen Who Grew Up to Be Heartland's Amy Fleming | amber-marshall-bullied-teen-found-refuge-with-horses-before-heartland | https://www.earlybirdtimes.com/amber-marshall-bullied-teen-found-refuge-with-horses-before-heartland/ | amber-marshall-horse-girl-post |
+| Oct 11, 2026 | EBT | Heartland Season 20 Reveals Jack Bartlett's Stroke. He Still Isn't Retiring. | jack-bartlett-stroke-heartland-season-20-decides-not-to-retire | https://www.earlybirdtimes.com/jack-bartlett-stroke-heartland-season-20-decides-not-to-retire/ | heartland-jack-bartlett-stroke-post |
+| Oct 10, 2026 | EBT | Twenty Seasons In, Amber Marshall Still Won't Leave the Ranch | amber-marshall-heartland-till-i-die | https://www.earlybirdtimes.com/amber-marshall-heartland-till-i-die/ | amber-marshall-heartland-season-20-post |
+| Oct 9, 2026 | okdaily.net | 6 Years Later: What Ty Borden Would Be Most Proud of in Amy Today (folder H1: "Nearly Six Years After Ty's Goodbye, Here's What He'd Be Proudest of in Amy") | what-ty-borden-would-be-proud-of-amy-heartland | https://www.okdaily.net/what-ty-borden-would-be-proud-of-amy-heartland/ | heartland-amy-after-ty-post (social images: ty-borden-proudest-amy-today-post) |
+| Oct 9, 2026 (Nov 22, 2026 REFRESH READY, not pasted yet; files /workspace/ebt-harmon-episode-count-refresh/; original folder still mark-harmon-gibbs-episode-count-post) | EBT | Mark Harmon Never Missed an Episode Until He Stayed in Alaska (live H1 still has an em dash and "Board The Plane Home"; refresh H1 pick drops the dash) | mark-harmon-ncis-episode-count | https://www.earlybirdtimes.com/mark-harmon-ncis-episode-count/ | ebt-harmon-episode-count-refresh (original: mark-harmon-gibbs-episode-count-post) |
+| Oct 9, 2026 | EBT | Walt Disney Was in the Audience the Night 12-Year-Old Annette Danced Swan Lake | the-night-walt-disney-discovered-annette | https://www.earlybirdtimes.com/the-night-walt-disney-discovered-annette/ | annette-funicello-post |
+| Oct 9, 2026 | EBT | From a Stable Kiss to a Wedding at the Ranch: Amy and Ty's Best Heartland Moments | classic-amy-ty-moments-heartland | https://www.earlybirdtimes.com/classic-amy-ty-moments-heartland/ | heartland-amy-ty-moments-post |
+| Oct 8, 2026 | EBT | Linda Hunt Was 64 and Already an Oscar Winner When She Became Hetty Lange | linda-hunt-then-and-now | https://www.earlybirdtimes.com/linda-hunt-then-and-now/ | linda-hunt-hetty-lange-post |
+| Oct 8, 2026 | EBT | Amber Marshall and Shawn Turner: A Horseback Wedding, a Farm Built by Hand, and 13 Years of Marriage | amber-marshall-husband-shawn-turner | https://www.earlybirdtimes.com/amber-marshall-husband-shawn-turner/ | amber-shawn-post |
+| Oct 8, 2026 | okdaily.net | Is Amber Marshall a Real Cowgirl? 9 Facts Heartland Fans Should Know | amber-marshall-real-cowgirl-facts | https://www.okdaily.net/amber-marshall-real-cowgirl-facts/ | amber-facts-post |
+| Oct 8, 2026 | not recorded | Why Americans Keep Coming Back to CBC's Heartland | why-americans-love-heartland-cbc | not recorded | heartland-us-post |
+| Oct 7, 2026 | not recorded | Tom Selleck Has Been Married Nearly Four Decades — and Still Puts the Teakettle On | tom-selleck-jillie-mack-marriage-tea-notes | not recorded | selleck-marriage-post (images only) |
+| Oct 7, 2026 | not recorded | 3 Heartland Actors Who Actually Live the Ranch Life | heartland-actors-who-live-ranch-life | not recorded | heartland-ranch-post? (images only, unsure) |
+| Oct 7, 2026 | not recorded | Amber Marshall on Ty's goodbye in Heartland Season 14 (exact title not recorded) | amber-marshall-heartland-season-14-ty-goodbye | not recorded | heartland-s14-post? (images only, unsure) |
+| Oct 3, 2026 | not recorded | Paul Newman Stood Up for Robert Redford When Hollywood Didn't Want Him | not recorded | not recorded | none |
+| Sep 20, 2026 | not recorded | Kelly Reilly / Beth Dutton article (exact title not recorded) | not recorded | not recorded | beth-post? (images only, unsure) |
+| Sep 19, 2026 | not recorded | What Only Makes Sense After Yellowstone Ended | not recorded | not recorded | yellowstone-post? (images only, unsure) |
+| Sep 19, 2026 | not recorded | Cable Bet Everything on Yellowstone. Then the Credits Rolled. | cable-bet-yellowstone-then-credits-rolled | not recorded | yellowstone-post? (unsure) |
+| Sep 19, 2026 | not recorded | Tom Selleck Was Broke and Failing in Hollywood Until He Turned 35 | not recorded | not recorded | selleck-post (images only) |
+| Sep 19, 2026 | not recorded | Heartland Amy & Ty favorite moments (exact title not recorded) | not recorded | not recorded | heartland-post? (images only, unsure) |
+| not recorded | not recorded | 10 Saddest Heartland Moments That Made Fans Cry | saddest-heartland-moments | not recorded | saddest-moments |
+| not recorded | not recorded | Heartland's Spartan: Amy Fleming's Horse, and the Two Real Horses Who Played Him | who-plays-spartan-heartland-stormy-hawk | not recorded | spartan |
+| Mar 2024 | EBT | Shaun Johnston: From Runway Model to Heartland's Jack Bartlett | shaun-johnston-before-heartland | https://www.earlybirdtimes.com/shaun-johnston-before-heartland/ | none |
+| Oct 2, 2026 | EBT | Jefferson White Is Bringing Jimmy to 'Marshals' Season 2 | marshals-season-2-jefferson-white-yellowstone | DELETED by user Oct 17, do not link | none |
+| Aug 3, 2026 | EBT | Marshals Season 2 Premiere Date Confirmed — Kayce Dutton Returns This October | marshals-season-2-premiere-date-how-to-watch | https://www.earlybirdtimes.com/marshals-season-2-premiere-date-how-to-watch/ | none |
+| Aug 24, 2026 | EBT | Emily from Yellowstone Looks Gorgeous in Real Life | emily-yellowstone-kathryn-kelly-in-real-life | https://www.earlybirdtimes.com/emily-yellowstone-kathryn-kelly-in-real-life/ | none |
+| not recorded | EBT | "I'll do Heartland till I die" piece (title not recorded; user is renaming slug, suggested amber-marshall-why-alberta-is-home) | amber-marshall-ill-do-heartland-till-i-die (final slug not recorded) | not recorded | none (user-supplied text only) |
+
+## (a) Folders with article files but NO row in the log
+- amber-marshall-vs-amy-post: "Amber Marshall Wouldn't Trade Her Life for Amy Fleming's", EBT /amber-marshall-amy-difference/ (existing post, rewrite)
+- heartland-core-values-post: "How a Quiet Canadian Ranch Show Outlasted Almost Everything on TV", planned slug why-heartland-is-so-popular-love-family-ranching, live status unknown
+- heartland-michelle-morgan-lou-post: "Heartland's Michelle Morgan: Still Lou, Now Directing Too", okdaily.net /meet-lou-fleming-michelle-morgan-cbc-heartland/ (existing post, rewrite)
+- ncis-gibbs-treehouse-hung-out-to-dry-post: "The Early NCIS Scene That Told Fans Exactly Who Gibbs Was", okdaily.info /gibbs-treehouse-ncis-season-1-emotional-moment/ (existing post, rewrite)
+- Also not in log: the "I'll do Heartland till I die" / Alberta-home article (no folder; only the user's attachment).
+
+## (b) Log rows with no article folder
+Paul Newman/Robert Redford; Tom Selleck x2 and Kelly Reilly Sep 20 / Yellowstone x2 / Amy & Ty Sep 19 / S14 / ranch-life (image folders only at most); Ty & Amy fan edit (heartland-ty-amy-our-own-house); shaun-johnston-before-heartland; both Marshals older posts; Emily from Yellowstone.
+
+## (c) Rows with no live URL that may be live now
+why-americans-love-heartland-cbc; tom-selleck-jillie-mack-marriage-tea-notes; heartland-actors-who-live-ranch-life; amber-marshall-heartland-season-14-ty-goodbye; Paul Newman; Kelly Reilly (Sep 20); What Only Makes Sense After Yellowstone Ended; cable-bet-yellowstone-then-credits-rolled; Tom Selleck Broke at 35; Amy & Ty favorite moments (Sep 19); saddest-heartland-moments; who-plays-spartan-heartland-stormy-hawk. Plus heartland-core-values (planned URL only). No row is literally marked "draft" except the Amy love row note, which is already LIVE.
+
+## (d) Duplicate clusters (fuzzy, conservative)
+- Amber "till I die" / staying on Heartland: /amber-marshall-heartland-till-i-die/, /amber-marshall-ill-do-heartland-till-i-die/ (to be renamed), partly /amber-marshall-heartland-amy-love-loss/.
+- Amber real life vs Amy: /amber-marshalls-real-life-is-surprisingly-close-to-amy-flemings/, /amber-marshall-amy-difference/, /amber-marshall-day-in-the-life-heartland-set/ (okdaily.net), /amber-marshall-real-cowgirl-facts/ (okdaily.net) — overlapping angle, likely fine but close.
+- Amy & Ty: /classic-amy-ty-moments-heartland/, Sep 19 Amy & Ty favorite moments (maybe the same post before rewrite; unsure), /heartland-ty-amy-our-own-house/, /what-ty-borden-would-be-proud-of-amy-heartland/, /heartland-life-on-the-ranch-after-ty/, S14 Ty goodbye, /amy-fleming-love-interests-heartland/.
+- Kelly Reilly/Beth: okdaily.info /kelly-reilly-surprised-beth-dutton-storylines/, okdaily.net /kelly-reilly-beth-dutton-still-surprises-her/ (Feb 2026, noted in log), Sep 20 Kelly Reilly article (unsure if one of these).
+- Shaun Johnston: /how-shaun-johnston-became-heartland-jack-bartlett/, /shaun-johnston-before-heartland/, /shaun-johnston-heartland-pilot-didnt-have-a-hope/.
+- Mark Harmon/Gibbs: /mark-harmon-ncis-episode-count/ (old 418 URL redirects), plus treehouse and Valderrama pieces (different angles).
+- Georgie: only one folder/row (/heartland-georgie-is-back/, old season-19 slug redirects). No second Georgie piece found.
+- Hetty: /what-happened-to-hetty-ncis/ and /linda-hunt-then-and-now/ (related, different angles).
+- Tom Selleck x2, Yellowstone-ending x2, Marshals/Jimmy x3 (one deleted).
